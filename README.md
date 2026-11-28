@@ -4,6 +4,10 @@ A butterfly that flies on your Windows desktop. Hover it for a menu with the tim
 
 This repository holds **only the downloads**, not the source code.
 
+<p align="center">
+  <img src="images/menu.png" alt="The butterfly standing on its menu: clock, CPU, memory, up time, free disk space, shortcut tiles and the butterfly picker" width="360">
+</p>
+
 **[⬇ Download the latest version](https://github.com/shizarman/Butterfly-releases/releases/latest)**
 
 | File | Use it when |
@@ -38,7 +42,9 @@ The first start takes a few seconds longer while Windows unpacks the exe.
 
 ## Upgrade
 
-Run the new setup. It closes the running butterfly, replaces it and starts it again. Your shortcuts and settings are kept.
+Tick **Tell me when a new version is out** in the menu (version 1.2.0 and later). Once a day it checks this page; when there's a new version, a tray message tells you and the tray menu shows **Download version …**.
+
+To upgrade, run the new setup. It closes the running butterfly, replaces it and starts it again. Your shortcuts and settings are kept.
 
 ## Uninstall
 
@@ -47,6 +53,12 @@ Run the new setup. It closes the running butterfly, replaces it and starts it ag
 This closes the butterfly and removes the app and its start-up entry. Your settings stay in `%AppData%\DesktopButterfly`. Delete that folder too if you want everything gone.
 
 ---
+
+## Six butterflies to choose from
+
+<p align="center">
+  <img src="images/butterflies.png" alt="Monarch, Blue Morpho, Tiger Swallowtail, Red Admiral, Cabbage White and Emerald Swallowtail" width="600">
+</p>
 
 ## Using it
 
@@ -72,11 +84,13 @@ In the menu you can:
   - Hide when an app is full screen
   - Hide from screen sharing and screenshots
   - Get missing website icons from DuckDuckGo (off by default)
+  - Tell me when a new version is out (off by default)
 
 ## Privacy
 
 - Nothing is sent anywhere except to download a website's own icon when you add a website shortcut.
 - If you turn on **Get missing website icons from DuckDuckGo**, the host name of a site whose icon can't be downloaded (for example `stackoverflow.com`) is sent to DuckDuckGo's icon service.
+- If you turn on **Tell me when a new version is out**, the app downloads this repo's small `version.json` once a day. Nothing about your PC is sent.
 - Settings and icons are stored only on your PC, in `%AppData%\DesktopButterfly`.
 
 ## Check a download (optional)
