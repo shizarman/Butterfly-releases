@@ -1,0 +1,94 @@
+# Desktop Butterfly — releases
+
+A butterfly that flies on your Windows desktop. Hover it for a menu with the time, CPU, memory and disk info, and your own shortcuts to apps, folders and websites.
+
+This repository holds **only the downloads**, not the source code.
+
+**[⬇ Download the latest version](https://github.com/shizarman/Butterfly-releases/releases/latest)**
+
+| File | Use it when |
+|---|---|
+| `DesktopButterfly-Setup-<version>.exe` | You want it installed with a Start menu entry and an uninstaller. **Recommended.** |
+| `DesktopButterfly-<version>-portable.zip` | You want a single exe you can run from any folder or a USB stick, with nothing installed. |
+| `SHA256SUMS.txt` | You want to check that the download wasn't changed. |
+
+**Requirements:** Windows 10 (1809 or later) or Windows 11, 64-bit. Nothing else to install: .NET is built into the exe.
+
+---
+
+## Install (setup)
+
+1. Download `DesktopButterfly-Setup-<version>.exe` from [the latest release](https://github.com/shizarman/Butterfly-releases/releases/latest).
+2. Run it. No administrator rights are needed; it installs for your user only, in `%LocalAppData%\Programs\Desktop Butterfly`.
+3. **If Windows SmartScreen says "Windows protected your PC":** the file isn't code-signed. Click **More info → Run anyway**.
+4. Choose your options:
+   - **Create a desktop shortcut** (off by default)
+   - **Start the butterfly when I sign in to Windows** (on by default)
+5. Click **Install**, leave **Start the butterfly now** ticked, and click **Finish**.
+
+The butterfly appears near the top of your screen. It has no taskbar button; its icon is in the notification area (tray), next to the clock.
+
+## Portable (no install)
+
+1. Download `DesktopButterfly-<version>-portable.zip`.
+2. Right-click it → **Extract All…**, then run `Butterfly.exe`.
+3. To have it start with Windows, tick **Start with Windows** in its menu.
+
+The first start takes a few seconds longer while Windows unpacks the exe.
+
+## Upgrade
+
+Run the new setup. It closes the running butterfly, replaces it and starts it again. Your shortcuts and settings are kept.
+
+## Uninstall
+
+**Settings → Apps → Installed apps → Desktop Butterfly → Uninstall** (or **Start menu → Desktop Butterfly → Uninstall Desktop Butterfly**).
+
+This closes the butterfly and removes the app and its start-up entry. Your settings stay in `%AppData%\DesktopButterfly`. Delete that folder too if you want everything gone.
+
+---
+
+## Using it
+
+| Do this | What happens |
+|---|---|
+| **Hover** (or right-click) the butterfly | It stops and the menu opens. |
+| **Drag** the butterfly | Move it anywhere, even to another monitor. It remembers the spot. |
+| Move the mouse away | The menu closes after about a second. |
+| **Win + Shift + B** | Hide or show the butterfly from anywhere. |
+| **Click** the tray icon | Show or hide it. Right-click the icon for **Show**, **Hide** and **Exit**. |
+
+In the menu you can:
+
+- **Add shortcuts:** click **+ Add**, then choose a website, an app or file, or a folder. Drag tiles to reorder them. Right-click a tile to change its icon or remove it.
+- **Choose a butterfly:** Monarch, Blue Morpho, Tiger Swallowtail, Red Admiral, Cabbage White or Emerald Swallowtail.
+- **Choose how it flies:**
+  - **Stand:** stays put.
+  - **Area:** flies in a strip across the screen (the default).
+  - **Free:** flies anywhere on its monitor.
+- **Change its size:** Small, Medium or Large.
+- **Options:**
+  - Start with Windows
+  - Hide when an app is full screen
+  - Hide from screen sharing and screenshots
+  - Get missing website icons from DuckDuckGo (off by default)
+
+## Privacy
+
+- Nothing is sent anywhere except to download a website's own icon when you add a website shortcut.
+- If you turn on **Get missing website icons from DuckDuckGo**, the host name of a site whose icon can't be downloaded (for example `stackoverflow.com`) is sent to DuckDuckGo's icon service.
+- Settings and icons are stored only on your PC, in `%AppData%\DesktopButterfly`.
+
+## Check a download (optional)
+
+In PowerShell, in the folder you downloaded to:
+
+```powershell
+Get-FileHash .\DesktopButterfly-Setup-1.1.0.exe -Algorithm SHA256
+```
+
+The hash must match the line for that file in `SHA256SUMS.txt` of the same release.
+
+## Problems?
+
+Open an [issue](https://github.com/shizarman/Butterfly-releases/issues) and say which Windows version you have and what happened.
