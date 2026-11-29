@@ -2,7 +2,7 @@
 
 A butterfly that flies on your Windows desktop. Hover it for a menu with the time, CPU, memory and disk info, and your own shortcuts to apps, folders and websites.
 
-**New: [Butterfly for Android](#android)**: the same butterfly, flying over your phone's apps.
+**New: [Butterfly for Android](#android)**: the time, your phone's battery, memory and storage, and your shortcuts, behind a butterfly icon you choose.
 
 This repository holds **only the downloads**, not the source code.
 
@@ -110,51 +110,45 @@ The hash must match the line for that file in `SHA256SUMS.txt` of the same relea
 ## Android
 
 <p align="center">
-  <img src="images/android.png" alt="The butterfly flying over the home screen, its menu card with the time, battery, memory, storage and shortcuts, and the settings screen with the six butterflies" width="800">
+  <img src="images/android.png" alt="The Butterfly icon in the app list, and the app: the time, battery, memory, up time, storage, shortcut tiles and the six butterflies to choose the icon from" width="560">
 </p>
 
-**[⬇ Download Butterfly for Android 1.0.0](https://github.com/shizarman/Butterfly-releases/releases/tag/android-v1.0.0)** (`Butterfly-Android-1.0.0.apk`, under 100 KB)
+**[⬇ Download Butterfly for Android 1.1.0](https://github.com/shizarman/Butterfly-releases/releases/tag/android-v1.1.0)** (`Butterfly-Android-1.1.0.apk`, under 100 KB)
 
-**Requirements:** Android 8.0 or later.
+**Requirements:** Android 8.0 or later. No special permissions.
 
 ### Install
 
-1. On your phone, open the download link above and tap **Butterfly-Android-1.0.0.apk**.
+1. On your phone, open the download link above and tap **Butterfly-Android-1.1.0.apk**.
 2. Open the downloaded file. If Android asks, allow your browser to **install unknown apps** (it's not from the Play Store), then tap **Install**.
 3. If **Play Protect** warns about an unknown app, tap **More details → Install anyway**.
-4. Open **Butterfly** and tap **Allow display over other apps**. Find **Butterfly** in the list, turn it on, and go back.
-5. Tap **Let the butterfly out**. If Android asks to allow notifications, tap **Allow**: the notification is how you show, hide or close the butterfly.
+4. Tap the **Butterfly** icon to open it.
 
 ### Using it
 
-| Do this | What happens |
-|---|---|
-| **Tap** the butterfly | Its menu opens: the time, battery, memory, up time, free storage and your shortcuts. |
-| **Drag** the butterfly | Move it anywhere. It remembers the spot. |
-| Tap outside the menu | The menu closes. |
-| The **notification** | **Hide** / **Show** the butterfly, or **Exit**. When it's hidden, tap the notification to bring it back. |
+The app shows the time, battery, memory, up time and free storage, and your shortcuts.
 
-In the menu or the app you can:
+- **Shortcuts:** tap one to open that app or website. Tap **+** to add an app or a website; **Edit** to reorder (▲ ▼) or remove them.
+- **Home screen icon:** pick one of the six butterflies (the same as on Windows) and it becomes the app's icon.
+  Your launcher may take a few seconds to show it, and some launchers move the icon back to the app list, so you may
+  need to put it on the home screen again.
+- **Options and About** (tap to open): website icons from DuckDuckGo (off), tell me when a new version is out (off).
 
-- **Add shortcuts** to apps and websites (in the app: **+ App**, **+ Website**; reorder with ▲ ▼).
-- **Choose a butterfly** (the same six as on Windows), **how it flies** (Stand, Area, Free) and its **size**.
-- **Options:** start again when the phone restarts (on by default), website icons from DuckDuckGo (off), tell me when a new version is out (off).
-
-Android doesn't let apps read CPU use, so the phone menu shows battery instead. Android also hides every app's
-floating windows while its own Settings app is open; that's normal.
+Android doesn't let apps read CPU use, so the phone version shows battery instead. Since 1.1 the butterfly no
+longer flies over other apps: many phones block that, so the app now runs nothing in the background.
 
 ### Upgrade and uninstall
 
-- **Upgrade:** turn on **Tell me when a new version is out**; a notification tells you when there is one. Install the new APK over the old one; your shortcuts and settings are kept.
+- **Upgrade:** turn on **Tell me when a new version is out**; when you open the app it shows a **Download** button if there is one. Install the new APK over the old one; your shortcuts and settings are kept.
 - **Uninstall:** hold the **Butterfly** icon → **Uninstall** (or Settings → Apps → Butterfly → Uninstall). This removes its settings too.
 
 ### Privacy
 
 The same as on Windows: nothing is sent anywhere except to download a website's own icon when you add a website
-shortcut, and (only if you turn them on) DuckDuckGo icons and a daily check of this repo's `android.json`.
-Settings stay on the phone.
+shortcut, and (only if you turn them on) DuckDuckGo icons and a check of this repo's `android.json` when you open
+the app, at most once a day. Settings stay on the phone.
 
-To check a download, compare its SHA-256 with `SHA256SUMS.txt` in [the Android release](https://github.com/shizarman/Butterfly-releases/releases/tag/android-v1.0.0).
+To check a download, compare its SHA-256 with `SHA256SUMS.txt` in [the Android release](https://github.com/shizarman/Butterfly-releases/releases/tag/android-v1.1.0).
 
 ## Problems?
 
