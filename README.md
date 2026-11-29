@@ -100,7 +100,7 @@ In the menu you can:
 In PowerShell, in the folder you downloaded to:
 
 ```powershell
-Get-FileHash .\DesktopButterfly-Setup-1.1.1.exe -Algorithm SHA256
+Get-FileHash .\DesktopButterfly-Setup-1.1.0.exe -Algorithm SHA256
 ```
 
 The hash must match the line for that file in `SHA256SUMS.txt` of the same release.
