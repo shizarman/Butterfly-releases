@@ -100,7 +100,7 @@ In the menu you can:
 In PowerShell, in the folder you downloaded to:
 
 ```powershell
-Get-FileHash .\DesktopButterfly-Setup-1.1.0.exe -Algorithm SHA256
+Get-FileHash .\DesktopButterfly-Setup-1.1.1.exe -Algorithm SHA256
 ```
 
 The hash must match the line for that file in `SHA256SUMS.txt` of the same release.
@@ -113,13 +113,13 @@ The hash must match the line for that file in `SHA256SUMS.txt` of the same relea
   <img src="images/android.png" alt="The Butterfly icon in the app list, and the app: the time, battery, memory, up time, storage, shortcut tiles and the six butterflies to choose the icon from" width="560">
 </p>
 
-**[⬇ Download Butterfly for Android 1.1.0](https://github.com/shizarman/Butterfly-releases/releases/tag/android-v1.1.0)** (`Butterfly-Android-1.1.0.apk`, under 100 KB)
+**[⬇ Download Butterfly for Android 1.1.1](https://github.com/shizarman/Butterfly-releases/releases/tag/android-v1.1.1)** (`Butterfly-Android-1.1.1.apk`, under 100 KB)
 
 **Requirements:** Android 8.0 or later. No special permissions.
 
 ### Install
 
-1. On your phone, open the download link above and tap **Butterfly-Android-1.1.0.apk**.
+1. On your phone, open the download link above and tap **Butterfly-Android-1.1.1.apk**.
 2. Open the downloaded file. If Android asks, allow your browser to **install unknown apps** (it's not from the Play Store), then tap **Install**.
 3. If **Play Protect** warns about an unknown app, tap **More details → Install anyway**.
 4. Tap the **Butterfly** icon to open it.
@@ -148,7 +148,7 @@ The same as on Windows: nothing is sent anywhere except to download a website's 
 shortcut, and (only if you turn them on) DuckDuckGo icons and a check of this repo's `android.json` when you open
 the app, at most once a day. Settings stay on the phone.
 
-To check a download, compare its SHA-256 with `SHA256SUMS.txt` in [the Android release](https://github.com/shizarman/Butterfly-releases/releases/tag/android-v1.1.0).
+To check a download, compare its SHA-256 with `SHA256SUMS.txt` in [the Android release](https://github.com/shizarman/Butterfly-releases/releases/tag/android-v1.1.1).
 
 ## Problems?
 
